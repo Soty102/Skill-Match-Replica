@@ -1,0 +1,351 @@
+/* =================================================
+   LARGE TABLETS / SMALL LAPTOPS
+   ================================================= */
+@media (max-width: 1000px) {
+
+    nav ul,
+    .registration {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+        margin-left: auto;
+        margin-right: 20px;
+    }
+
+    .hero-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-content
+     {
+        width: 100%;
+        height: auto;
+    }
+
+     .hero-image {
+        width: 60%;
+        height: 300px;
+    }
+
+    .hero-overlay {
+        width: 200px;
+    }
+
+    .hero-content {
+        padding: 40px 20px;
+    }
+
+    
+
+    .testimonial-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* =================================================
+   TABLETS
+   ================================================= */
+@media (max-width: 900px) {
+
+    nav {
+        height: 70px;
+    }
+
+    nav img {
+        width: 160px;
+        margin: 10px;
+        padding: 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+        width: 100%;
+    }
+
+    .hero-content p {
+        width: 100%;
+    }
+
+    .search-bar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .search-bar input,
+    .search-bar button {
+        width: 100%;
+    }
+
+    
+
+    .testimonial-image img {
+        width: 100%;
+        max-width: 380px;
+    }
+}
+
+/* =================================================
+   MOBILE DEVICES
+   ================================================= */
+@media (max-width: 768px) {
+
+    nav ul {
+        width: 70%;
+    }
+    #hamburger{
+        display: block;
+    }
+    /* HERO */
+    .hero-content h1,
+    .browse-content h1,
+    .job-content h1,
+    .hero-content p,
+    .browse-content p,
+    .job-content p {
+        width: 90%;
+    }
+
+    .hero-image {
+        width: 45%;
+        height: 400px;
+    }
+
+    
+
+    /* LISTS */
+    .course-list,
+    
+    .insight-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .course-card,
+    
+    .insight-card {
+        width: 80%;
+    }
+
+    .course-card p{
+        font-size: 15px;
+    }
+
+    /* HERO TAG */
+    .hero-tag h4 {
+        width: 100%;
+        font-size: 30px;
+    }
+
+    .hero-tag p {
+        width: 100%;
+    }
+
+    /* HERO SECTION 2 */
+    .hero-content2 {
+        width: 100%;
+        padding: 50px 20px;
+    }
+
+    .hero-content2 a {
+        display: block;
+        margin: 12px auto;
+    }
+
+   
+
+    /* FOOTER */
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* ===============================
+       LANCER SECTION
+       =============================== */
+    .lancer-container {
+        margin-top: 40px;
+        padding: 0 15px;
+    }
+
+    .lancer-header {
+        padding: 40px 10px;
+    }
+
+    .lancer-header p {
+        font-size: 28px;
+        line-height: 1.2;
+    }
+
+    .lancer-header pre {
+        font-size: 15px;
+        white-space: normal;
+    }
+
+    .lancer-list {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .lancer-card {
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    .lancer-card img {
+        height: 260px;
+    }
+
+    .lancer-card h3 {
+        font-size: 18px;
+    }
+
+    .lancer-card p {
+        font-size: 14px;
+    }
+
+    .lancer-search {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 25px;
+    }
+
+    .lancer-search span {
+        width: 100%;
+        text-align: center;
+    }
+
+    .book-btn{
+        font-size: 13px;
+    }
+}
+
+/* =================================================
+   SMALL PHONES
+   ================================================= */
+@media (max-width: 600px) {
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+   
+    .hero-image {
+        width: 60%;
+        height: 300px;
+    }
+
+    .hero-overlay {
+        width: 200px;
+    }
+
+    .browse-content h1,
+    .job-content h1 {
+        font-size: 38px;
+    }
+
+    .browse-content p,
+    .job-content p {
+        font-size: 17px;
+    }
+
+    .job-content {
+        transform: translateY(-50px);
+    }
+
+    .job-container {
+        width: 85%;
+    }
+
+    
+    .hero-section2 {
+        margin-top: 60px;
+        height: auto;
+    }
+
+    .testimonial-content blockquote {
+        font-size: 22px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
+
+/* =================================================
+   EXTRA SMALL PHONES
+   ================================================= */
+@media (max-width: 480px) {
+
+    
+
+    nav img {
+        width: 140px;
+    }
+
+    .hero-content {
+        padding: 30px 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 24px;
+    }
+
+    .browse-content,
+   
+    .hero-content2,
+    .testimonial-section {
+        padding: 30px 15px;
+    }
+}
+
+
+
+
+@media (max-width: 1024px) {
+    .job-list {
+        gap: 20px;
+        margin-top: 0; /* fixed */
+        padding-top: 30px;
+    }
+
+    .job-card {
+        width: 300px;
+        height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .job-list {
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 0;
+        padding: 20px 0 0 0; /* keep space on top */
+    }
+
+    .job-card {
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .job-card {
+        padding: 18px;
+        border-radius: 10px;
+    }
+}
